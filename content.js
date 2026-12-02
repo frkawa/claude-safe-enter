@@ -10,6 +10,7 @@
 const TARGET_SELECTOR = [
   '[data-testid="chat-input"]',      // メインの入力欄
   '.cds-user-message-body textarea', // 過去メッセージの編集欄
+  '[data-cds="ChatComposerEditor"]', // Claude Duet の入力欄（メイン・サイドペイン）
 ].join(', ');
 
 // イベントの読み取り専用プロパティを、このイベント1回分だけ上書きする

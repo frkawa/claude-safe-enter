@@ -13,7 +13,7 @@ claude.ai で Enter の誤送信を防ぐ Chrome 拡張。
   - Cmd+Enter → `metaKey/ctrlKey = false` にして送信させる
   - `isComposing` / `keyCode === 229` は素通し
 - 書き換えをページ側に見せるため `"world": "MAIN"` で実行（デフォルトの isolated world だと効かない）
-- 対象は `TARGET_SELECTOR`（メイン入力欄と編集欄）。UI 変更で効かなくなったらここを直す
+- 対象は `TARGET_SELECTOR`（メイン入力欄・編集欄・Claude Duet の入力欄）。UI 変更で効かなくなったらここを直す
 
 ## ON/OFF
 
